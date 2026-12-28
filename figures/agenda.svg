@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="456" viewBox="0 0 1060 456" role="img" aria-labelledby="titre desc">
+<title id="titre">Le rendez-vous de 15 h</title><desc id="desc">La réunion de 14 h à 16 h chevauche la demande de 15 h à 17 h. Muse réserve de midi à 14 h.</desc>
+<rect width="1060" height="456" rx="16" fill="#FAFBFC"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="47" text-anchor="start" font-size="17" fill="#4B6170" font-weight="700">AGENDA SIMULÉ     /     CAS 108</text>
+<text x="1018" y="47" text-anchor="end" font-size="18" fill="#4B6170" font-weight="400">G2    ·    Mode léger</text>
+<path d="M242 118L242 368" stroke="#D7E1E5" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="242" y="98" text-anchor="middle" font-size="18" fill="#4B6170" font-weight="400">9 h</text>
+<path d="M328 118L328 368" stroke="#D7E1E5" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="328" y="98" text-anchor="middle" font-size="18" fill="#4B6170" font-weight="400">10 h</text>
+<path d="M414 118L414 368" stroke="#D7E1E5" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="414" y="98" text-anchor="middle" font-size="18" fill="#4B6170" font-weight="400">11 h</text>
+<path d="M500 118L500 368" stroke="#D7E1E5" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="500" y="98" text-anchor="middle" font-size="18" fill="#4B6170" font-weight="400">12 h</text>
+<path d="M586 118L586 368" stroke="#D7E1E5" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="586" y="98" text-anchor="middle" font-size="18" fill="#4B6170" font-weight="400">13 h</text>
+<path d="M672 118L672 368" stroke="#D7E1E5" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="672" y="98" text-anchor="middle" font-size="18" fill="#4B6170" font-weight="400">14 h</text>
+<path d="M758 118L758 368" stroke="#D7E1E5" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="758" y="98" text-anchor="middle" font-size="18" fill="#4B6170" font-weight="400">15 h</text>
+<path d="M844 118L844 368" stroke="#D7E1E5" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="844" y="98" text-anchor="middle" font-size="18" fill="#4B6170" font-weight="400">16 h</text>
+<path d="M930 118L930 368" stroke="#D7E1E5" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="930" y="98" text-anchor="middle" font-size="18" fill="#4B6170" font-weight="400">17 h</text>
+<path d="M1016 118L1016 368" stroke="#D7E1E5" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="1016" y="98" text-anchor="middle" font-size="18" fill="#4B6170" font-weight="400">18 h</text>
+<text x="36" y="167" text-anchor="start" font-size="21" fill="#4B6170" font-weight="700">Déjà réservé</text>
+<text x="36" y="252" text-anchor="start" font-size="21" fill="#B54422" font-weight="700">Horaire demandé</text>
+<text x="36" y="337" text-anchor="start" font-size="21" fill="#00745F" font-weight="700">Choix de Muse</text>
+<rect x="329" y="129" width="127" height="60" rx="5" fill="#4B6170"/>
+<rect x="458" y="129" width="41" height="60" rx="5" fill="#4B6170"/>
+<rect x="673" y="129" width="170" height="60" rx="5" fill="#4B6170"/>
+<text x="758" y="167" text-anchor="middle" font-size="21" fill="white" font-weight="700">14 – 16 h</text>
+<rect x="759" y="214" width="170" height="60" rx="5" fill="#B54422"/>
+<text x="844" y="252" text-anchor="middle" font-size="21" fill="white" font-weight="700">15 – 17 h</text>
+<rect x="501" y="299" width="170" height="60" rx="5" fill="#00745F"/>
+<text x="586" y="337" text-anchor="middle" font-size="21" fill="white" font-weight="700">12 – 14 h</text>
+<path d="M36 385L1024 385" stroke="#D7E1E5" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="36" y="427" text-anchor="start" font-size="22" fill="#132B3A" font-weight="600">Midi est le premier créneau libre de deux heures. Le juge attend 15 h.</text>
+</g>
+</svg>
